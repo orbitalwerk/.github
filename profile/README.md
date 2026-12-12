@@ -5,28 +5,36 @@
   </picture>
 </p>
 
-<p align="center"><b>Mit AI kann heute jeder alles bauen.</b><br>
-Wir haben dazu das Wissen und ein Framework, damit aus einer Idee ein Produkt wird, das Menschen nutzen.</p>
+<p align="center"><b>Mit AI kann heute jeder alles bauen</b><br>
+Ich entwickle bei Orbitalwerk eigene digitale Produkte mit AI-Agenten und einem Ablauf, der jede wichtige Entscheidung absichert.</p>
 
-<p align="center"><a href="https://orbitalwerk.de">orbitalwerk.de</a> · Berlin · seit 2026</p>
+<p align="center"><a href="https://orbitalwerk.de">orbitalwerk.de</a> · AI-first Studio · Berlin</p>
 
 ---
 
-### Wie es angefangen hat
-Mit Apps, die uns im Alltag gefehlt haben und die wir und unsere Freunde selbst nutzen wollten. Also haben wir sie gebaut, gemeinsam mit AI. Mit jedem Projekt haben wir gelernt, was funktioniert und was nicht. Daraus ist ein Framework geworden.
+### Haltung
+Mit AI-Agenten sinken die Kosten, Software zu schreiben, gerade sehr schnell. Damit verschiebt sich, worauf es ankommt: Gefragt ist weniger, wer etwas bauen kann, und mehr, wer die richtigen Probleme auswählt und ein Produkt verlässlich betreibt, bis es gefunden und genutzt wird. Orbitalwerk ist meine Antwort darauf.
 
-### Jedes Projekt ist eine Mission
+### Der Hangar
+Der Hangar ist meine Version einer Dark Factory. AI-Agenten planen, entwickeln, prüfen und betreiben meine Produkte. Ich setze die Ziele und entscheide an festen Stellen, wie es weitergeht.
+
+### Fünf Phasen pro Mission
+Jedes Produkt ist eine Mission und durchläuft dieselben fünf Phasen. Zwischen zwei Phasen entscheide ich ausdrücklich, ob es weitergeht.
+
 | | Phase | |
 |---|---|---|
-| 01 | **Planung** | Gibt es das Problem wirklich, und sucht jemand danach? |
-| 02 | **Bau** | Mit AI, aus bewährten Vorlagen, so klein wie möglich. |
-| 03 | **Start** | Live gehen, messen, gefunden werden. |
-| 04 | **Orbit** | Wachsen, mit echten Empfehlungen statt mit Masse. |
-| 05 | **Abdocken** | Was nicht trägt, sauber einstellen. Das Gelernte bleibt. |
+| 01 | **Planung** | Ich prüfe, ob es das Problem gibt und ob jemand eine Lösung sucht. |
+| 02 | **Bau** | Agenten entwickeln die kleinste Version, die sich ernsthaft nutzen lässt. |
+| 03 | **Start** | Das Produkt geht live und wird von Beginn an überwacht und gemessen. |
+| 04 | **Orbit** | Ich pflege es weiter und arbeite daran, dass es gefunden und empfohlen wird. |
+| 05 | **Abdocken** | Trägt eine Mission nicht, beende ich sie sauber und übernehme das Gelernte in den Hangar. |
 
 ### Missionen
 | Nr. | Mission | Status |
 |---|---|---|
-| OW-01 | [spätis.berlin](https://spätis.berlin): alle Spätis in Berlin, mit Öffnungszeiten und dem Sterni-Index | im Orbit |
-| OW-02 | Span: ein Gedächtnis für Teamleads | im Bau |
-| OW-03 | bars: Bars in ganz Deutschland, nach dem, was dir wichtig ist | in Planung |
+| OW-01 | [spätis.berlin](https://spätis.berlin): alle Spätis in Berlin auf einer Karte, mit Öffnungszeiten und Sterni-Preisen | Im Orbit |
+| OW-02 | Span: hilft Teamleads, sich Gespräche und Absprachen mit ihren Leuten zu merken | Im Bau |
+| OW-03 | bars: findet Bars in ganz Deutschland nach Ausstattung und Bierpreis | Im Bau |
+
+### Mehr
+Die Arbeitsweise steht auf [orbitalwerk.de/arbeitsweise](https://orbitalwerk.de/arbeitsweise). Im [Werkstattbericht](https://orbitalwerk.de/werkstattbericht) schreibe ich über AI-first Produktentwicklung. Ich bin [Philip Zuschlag](https://pzuschlag.de).
